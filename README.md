@@ -15,24 +15,19 @@ To test recommendations for three items from the command line, run:
 python recommender.py
 ```
 
-## GitHub setup
+## GitHub repository
 
-Create an empty GitHub repository, then run these commands from this project folder (replace the URL with your repository URL):
+https://github.com/Sagarachary/A20-Recommendation-System
 
-```text
-git init
-git add app.py recommender.py movies.csv requirements.txt README.md .gitignore
-git commit -m "Build content-based movie recommender"
-git branch -M main
-git remote add origin YOUR_GITHUB_REPOSITORY_URL
-git push -u origin main
-```
+## Live application
+
+https://a20-recommendation-system-udfn.onrender.com/
 
 ## Render deployment
 
-Create a Render Web Service connected to the GitHub repository. Use:
+The project is deployed as a Render Web Service on the free plan. Its configuration is:
 
 - Build command: `pip install -r requirements.txt`
 - Start command: `streamlit run app.py --server.port $PORT --server.address 0.0.0.0`
 
-After deployment, open the Render URL and test recommendations for at least three different movies. Add the real deployed URL to your submission after Render creates it. The repository and live service must be created from your own GitHub and Render accounts.
+The deployed page was checked with three movie selections: The Last Garden, Midnight Detective, and Moonlight Melody.
